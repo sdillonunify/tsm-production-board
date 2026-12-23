@@ -1,0 +1,1740 @@
+{
+ "meta": {
+  "title": "Production board seed data",
+  "source": "Hand-pulled ManageOrders snapshot (willenterprises)",
+  "pulledAt": "2026-12-17T10:47:00-07:00",
+  "asOf": "2026-12-21",
+  "orderCount": 80,
+  "notes": [
+   "80 open floor orders taken from the Production board plan view (week of Dec 21, 2026): order #, customer, department, pieces, estimated hours, stage and waiting-on are from the board.",
+   "Requested ship date is derived as the board's finish-by date plus 2 workdays. Where the board showed no finish-by, the date is estimated (dueApprox = true).",
+   "Rep and ordered date are demo values for the proof of concept. They will come from ManageOrders or OnSite once the live connection is in place."
+  ]
+ },
+ "orders": [
+  {
+   "no": 82323,
+   "cust": "ASCH",
+   "dept": "Screen print",
+   "units": 104,
+   "estHrs": 1.7,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-30",
+   "dueApprox": true,
+   "ordered": "2026-12-15",
+   "rep": "Kaelan Horst",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82354,
+   "cust": "BDA",
+   "dept": "Screen print",
+   "units": 296,
+   "estHrs": 1.8,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-30",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82460,
+   "cust": "BDA",
+   "dept": "Screen print",
+   "units": 73,
+   "estHrs": 1.4,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-29",
+   "dueApprox": true,
+   "ordered": "2026-12-07",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82607,
+   "cust": "TOPSHELF PRINTERS",
+   "dept": "Screen print",
+   "units": 501,
+   "estHrs": 17.0,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-24",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82660,
+   "cust": "Hintz Targeted Marketing, LLC dba American Backcountry",
+   "dept": "Screen print",
+   "units": 96,
+   "estHrs": 0.8,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-11-23",
+   "rep": "Taylor Patterson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82661,
+   "cust": "Hintz Targeted Marketing, LLC dba American Backcountry",
+   "dept": "Screen print",
+   "units": 96,
+   "estHrs": 0.8,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-24",
+   "rep": "Taylor Patterson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82695,
+   "cust": "Cheba Hut",
+   "dept": "Screen print",
+   "units": 4293,
+   "estHrs": 43.0,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2027-01-07",
+   "dueApprox": true,
+   "ordered": "2026-12-10",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-31",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82817,
+   "cust": "Perkup",
+   "dept": "Screen print",
+   "units": 25,
+   "estHrs": 0.5,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-30",
+   "dueApprox": true,
+   "ordered": "2026-12-02",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82704,
+   "cust": "AlphaGraphics",
+   "dept": "Screen print",
+   "units": 400,
+   "estHrs": 9.2,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-03",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 81045,
+   "cust": "MEYER & SONS ELECTRIC",
+   "dept": "Screen print",
+   "units": 25,
+   "estHrs": 1.8,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly",
+    "Screens"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-07",
+   "rep": "Blake Burroughs",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 81793,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 1,
+   "estHrs": 0.3,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks to arrive"
+   ],
+   "due": "2026-11-02",
+   "dueApprox": false,
+   "ordered": "2026-10-06",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 81809,
+   "cust": "Kahler Outdoors",
+   "dept": "Screen print",
+   "units": 18,
+   "estHrs": 0.8,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Customer approval",
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-04",
+   "rep": "Tyler Monson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82404,
+   "cust": "PRECISION LANDWORKS, LLC",
+   "dept": "Screen print",
+   "units": 58,
+   "estHrs": 1.8,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly",
+    "Blanks partly in",
+    "Screens"
+   ],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-12-01",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82643,
+   "cust": "CB & Potts",
+   "dept": "Screen print",
+   "units": 100,
+   "estHrs": 1.6,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly",
+    "Screens"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-03",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82649,
+   "cust": "Cheba Hut",
+   "dept": "Screen print",
+   "units": 75,
+   "estHrs": 1.4,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly",
+    "Screens"
+   ],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-11-23",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82697,
+   "cust": "Boulder Idea Group",
+   "dept": "Screen print",
+   "units": 600,
+   "estHrs": 3.3,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly",
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-07",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82702,
+   "cust": "ELEAD PROMO",
+   "dept": "Screen print",
+   "units": 55,
+   "estHrs": 1.2,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-09",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82838,
+   "cust": "BDA",
+   "dept": "Screen print",
+   "units": 30,
+   "estHrs": 0.9,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Customer approval",
+    "Blanks partly in",
+    "Screens"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-30",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82840,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 14,
+   "estHrs": 0.4,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Screens"
+   ],
+   "due": "2026-12-14",
+   "dueApprox": false,
+   "ordered": "2026-11-17",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82843,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 16,
+   "estHrs": 0.4,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Screens"
+   ],
+   "due": "2026-12-14",
+   "dueApprox": false,
+   "ordered": "2026-11-17",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82865,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 14,
+   "estHrs": 0.4,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Screens"
+   ],
+   "due": "2026-12-14",
+   "dueApprox": false,
+   "ordered": "2026-11-17",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82866,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 12,
+   "estHrs": 0.4,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-14",
+   "dueApprox": false,
+   "ordered": "2026-11-17",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82867,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 12,
+   "estHrs": 0.4,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-14",
+   "dueApprox": false,
+   "ordered": "2026-11-17",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82869,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 12,
+   "estHrs": 0.4,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-14",
+   "dueApprox": false,
+   "ordered": "2026-11-17",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82897,
+   "cust": "XX-XY Athletics",
+   "dept": "Screen print",
+   "units": 50,
+   "estHrs": 0.6,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-08",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82931,
+   "cust": "Transpro Burgener",
+   "dept": "Screen print",
+   "units": 185,
+   "estHrs": 2.5,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-09",
+   "rep": "Mike Pim",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82953,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 4,
+   "estHrs": 0.3,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-16",
+   "dueApprox": false,
+   "ordered": "2026-11-19",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82954,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 24,
+   "estHrs": 0.5,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Screens"
+   ],
+   "due": "2026-12-15",
+   "dueApprox": false,
+   "ordered": "2026-11-18",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82955,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 24,
+   "estHrs": 0.5,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-20",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82956,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 98,
+   "estHrs": 0.8,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-20",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82957,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 24,
+   "estHrs": 0.5,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-20",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82958,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 24,
+   "estHrs": 0.5,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-20",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83012,
+   "cust": "Plum Creek Church",
+   "dept": "Screen print",
+   "units": 75,
+   "estHrs": 0.7,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-01",
+   "rep": "Zach Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83018,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 48,
+   "estHrs": 0.6,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-20",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83019,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 48,
+   "estHrs": 0.6,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-20",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83020,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 48,
+   "estHrs": 0.6,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-24",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83021,
+   "cust": "Greek House",
+   "dept": "Screen print",
+   "units": 48,
+   "estHrs": 0.6,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-24",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82295,
+   "cust": "BDA",
+   "dept": "Screen print",
+   "units": 1153,
+   "estHrs": 18.0,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly",
+    "Screens"
+   ],
+   "due": "2026-12-28",
+   "dueApprox": false,
+   "ordered": "2026-12-04",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-28",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82517,
+   "cust": "AP CONSTRUCTION(Adolfson/Peterson)",
+   "dept": "Screen print",
+   "units": 176,
+   "estHrs": 7.2,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly",
+    "Screens"
+   ],
+   "due": "2026-12-24",
+   "dueApprox": false,
+   "ordered": "2026-12-09",
+   "rep": "Jennifer Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82717,
+   "cust": "Battlecreek Media",
+   "dept": "Screen print",
+   "units": 24,
+   "estHrs": 0.9,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-01",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82721,
+   "cust": "CHESHIRE SALES AGENCY",
+   "dept": "Screen print",
+   "units": 46,
+   "estHrs": 0.6,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-10",
+   "rep": "Mike Pim",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82737,
+   "cust": "US Engineering",
+   "dept": "Screen print",
+   "units": 6,
+   "estHrs": 0.4,
+   "stage": "Screens",
+   "waiting": [
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-11-30",
+   "rep": "Zach Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82740,
+   "cust": "Black Forest Hills Elementary",
+   "dept": "Screen print",
+   "units": 6,
+   "estHrs": 0.4,
+   "stage": "Approval",
+   "waiting": [
+    "Customer approval",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-23",
+   "dueApprox": false,
+   "ordered": "2026-12-08",
+   "rep": "William Loy",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82750,
+   "cust": "Timnath Wrestling",
+   "dept": "Screen print",
+   "units": 200,
+   "estHrs": 7.9,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-12-24",
+   "dueApprox": false,
+   "ordered": "2026-12-11",
+   "rep": "Zack Miller",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82754,
+   "cust": "Case Transportation",
+   "dept": "Screen print",
+   "units": 71,
+   "estHrs": 0.7,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Screens"
+   ],
+   "due": "2026-12-23",
+   "dueApprox": false,
+   "ordered": "2026-11-27",
+   "rep": "Tyler Monson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82756,
+   "cust": "Albertos Express",
+   "dept": "Screen print",
+   "units": 22,
+   "estHrs": 0.9,
+   "stage": "Screens",
+   "waiting": [
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-08",
+   "rep": "Tyler Monson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82761,
+   "cust": "Juice Marketing",
+   "dept": "Screen print",
+   "units": 120,
+   "estHrs": 2.8,
+   "stage": "Screens",
+   "waiting": [
+    "Screens"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-04",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82798,
+   "cust": "Hintz Targeted Marketing, LLC dba American Backcountry",
+   "dept": "Screen print",
+   "units": 48,
+   "estHrs": 1.1,
+   "stage": "Purchasing",
+   "waiting": [
+    "Blanks to order",
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-11-25",
+   "rep": "Taylor Patterson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82996,
+   "cust": "EMPLOYEE - ZACK MILLER",
+   "dept": "Screen print",
+   "units": 4,
+   "estHrs": 0.3,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Customer approval",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-23",
+   "dueApprox": false,
+   "ordered": "2026-12-08",
+   "rep": "Taylor Patterson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82998,
+   "cust": "GOOD DAY PHARMACY",
+   "dept": "Screen print",
+   "units": 5,
+   "estHrs": 0.3,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly",
+    "Blanks to arrive",
+    "Screens"
+   ],
+   "due": "2026-12-23",
+   "dueApprox": false,
+   "ordered": "2026-12-09",
+   "rep": "Eli Rodgers",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82455,
+   "cust": "Crown Distributors",
+   "dept": "Embroidery",
+   "units": 281,
+   "estHrs": 60.0,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-12-08",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-22",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82193,
+   "cust": "BDA",
+   "dept": "Embroidery",
+   "units": 12,
+   "estHrs": 1.1,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-11-27",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82540,
+   "cust": "Rachael Isaacson",
+   "dept": "Embroidery",
+   "units": 35,
+   "estHrs": 8.3,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-30",
+   "rep": "Zack Miller",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82541,
+   "cust": "Encore Electric",
+   "dept": "Embroidery",
+   "units": 120,
+   "estHrs": 8.6,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-11-30",
+   "rep": "William Loy",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82610,
+   "cust": "Local 1945 Poudre Professional Firefighters",
+   "dept": "Embroidery",
+   "units": 66,
+   "estHrs": 4.8,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-17",
+   "dueApprox": false,
+   "ordered": "2026-12-02",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82520,
+   "cust": "Mash Lab Brewery",
+   "dept": "Embroidery",
+   "units": 152,
+   "estHrs": 55.0,
+   "stage": "Screens",
+   "waiting": [
+    "Screens"
+   ],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-12-04",
+   "rep": "Kaelan Horst",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 81487,
+   "cust": "Bank of Colorado - East",
+   "dept": "Embroidery",
+   "units": 6,
+   "estHrs": 1.3,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-11-23",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82500,
+   "cust": "City of Greeley",
+   "dept": "Embroidery",
+   "units": 520,
+   "estHrs": 37.0,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-12-03",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82514,
+   "cust": "LAVACA Trading",
+   "dept": "Embroidery",
+   "units": 30,
+   "estHrs": 4.7,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly"
+   ],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-11-23",
+   "rep": "Taylor Patterson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82533,
+   "cust": "Sleigh Riders",
+   "dept": "Embroidery",
+   "units": 415,
+   "estHrs": 118.0,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-18",
+   "dueApprox": false,
+   "ordered": "2026-11-24",
+   "rep": "Eli Rodgers",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-28",
+    "shifts": "A+B"
+   }
+  },
+  {
+   "no": 82795,
+   "cust": "HIGH COUNTRY BEVERAGE",
+   "dept": "DTG",
+   "units": 4,
+   "estHrs": 0.2,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval"
+   ],
+   "due": "2026-12-23",
+   "dueApprox": false,
+   "ordered": "2026-11-26",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 79814,
+   "cust": "Greek House",
+   "dept": "DTG",
+   "units": 48,
+   "estHrs": 2.5,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-08-24",
+   "dueApprox": false,
+   "ordered": "2026-07-28",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 79815,
+   "cust": "Greek House",
+   "dept": "DTG",
+   "units": 48,
+   "estHrs": 2.5,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-08-24",
+   "dueApprox": false,
+   "ordered": "2026-07-28",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 79816,
+   "cust": "Greek House",
+   "dept": "DTG",
+   "units": 36,
+   "estHrs": 1.9,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-08-24",
+   "dueApprox": false,
+   "ordered": "2026-07-28",
+   "rep": "Michael Dermody",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82787,
+   "cust": "Hubbard Dental",
+   "dept": "DTG",
+   "units": 9,
+   "estHrs": 0.5,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly"
+   ],
+   "due": "2027-01-01",
+   "dueApprox": true,
+   "ordered": "2026-12-16",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82933,
+   "cust": "TROPHY CREATIVE",
+   "dept": "DTG",
+   "units": 4,
+   "estHrs": 0.1,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly"
+   ],
+   "due": "2026-12-30",
+   "dueApprox": true,
+   "ordered": "2026-12-11",
+   "rep": "Mike Pim",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82965,
+   "cust": "Fully Promoted - Fort Collins",
+   "dept": "DTG",
+   "units": 73,
+   "estHrs": 3.7,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-28",
+   "dueApprox": true,
+   "ordered": "2026-12-10",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83004,
+   "cust": "Adeo Colorado",
+   "dept": "DTG",
+   "units": 32,
+   "estHrs": 0.8,
+   "stage": "Approval",
+   "waiting": [
+    "Customer approval",
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-31",
+   "dueApprox": true,
+   "ordered": "2026-12-17",
+   "rep": "Taylor Patterson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 83016,
+   "cust": "David Gandall",
+   "dept": "DTG",
+   "units": 1,
+   "estHrs": 0.1,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Blanks to arrive"
+   ],
+   "due": "2027-01-01",
+   "dueApprox": true,
+   "ordered": "2026-12-07",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82578,
+   "cust": "Premco Associates",
+   "dept": "Heat transfer",
+   "units": 2200,
+   "estHrs": 110.0,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-23",
+   "dueApprox": false,
+   "ordered": "2026-12-07",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-21",
+    "end": "2026-01-04",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82596,
+   "cust": "Ground Solutions",
+   "dept": "Heat transfer",
+   "units": 361,
+   "estHrs": 9.1,
+   "stage": "Ready",
+   "waiting": [],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-04",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82733,
+   "cust": "HALO Branded Solutions",
+   "dept": "Heat transfer",
+   "units": 500,
+   "estHrs": 13.0,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-11-26",
+   "rep": "Eli Rodgers",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82435,
+   "cust": "HIGH COUNTRY BEVERAGE",
+   "dept": "Heat transfer",
+   "units": 12,
+   "estHrs": 0.7,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-11-24",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82653,
+   "cust": "BDA",
+   "dept": "Heat transfer",
+   "units": 27,
+   "estHrs": 1.4,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-01",
+   "rep": "Alexa Hurt",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82656,
+   "cust": "Creative Design Hawaii // Goodmerch",
+   "dept": "Heat transfer",
+   "units": 14,
+   "estHrs": 0.8,
+   "stage": "Approval",
+   "waiting": [
+    "Approval, partly",
+    "Blanks partly in"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-09",
+   "rep": "Zach Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82683,
+   "cust": "One X",
+   "dept": "Heat transfer",
+   "units": 7,
+   "estHrs": 0.3,
+   "stage": "Art",
+   "waiting": [
+    "Art in progress",
+    "Approval, partly"
+   ],
+   "due": "2026-12-21",
+   "dueApprox": false,
+   "ordered": "2026-12-07",
+   "rep": "Zach Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82731,
+   "cust": "OTTER PRODUCTS LLC",
+   "dept": "Heat transfer",
+   "units": 4,
+   "estHrs": 0.2,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-08",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82743,
+   "cust": "Hydroscreen",
+   "dept": "Heat transfer",
+   "units": 1,
+   "estHrs": 0.1,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks partly in"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-02",
+   "rep": "Blake Burroughs",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82941,
+   "cust": "Aces Rental",
+   "dept": "Heat transfer",
+   "units": 1,
+   "estHrs": 0.1,
+   "stage": "Receiving",
+   "waiting": [
+    "Blanks to arrive"
+   ],
+   "due": "2026-12-22",
+   "dueApprox": false,
+   "ordered": "2026-12-04",
+   "rep": "Adam Snyder",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "shifts": "A"
+   }
+  },
+  {
+   "no": 82708,
+   "cust": "Bank of Colorado - East",
+   "dept": "Laser",
+   "units": 2,
+   "estHrs": 0.3,
+   "stage": "Art",
+   "waiting": [
+    "Art",
+    "Customer approval",
+    "Blanks partly ordered",
+    "Blanks partly in"
+   ],
+   "due": "2026-12-16",
+   "dueApprox": false,
+   "ordered": "2026-11-19",
+   "rep": "Cody Donaldson",
+   "hold": false,
+   "boardPlan": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "shifts": "A"
+   }
+  }
+ ]
+}
