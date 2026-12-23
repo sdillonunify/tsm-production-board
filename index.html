@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Production Board | Topshelf Merch</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="assets/tsm-logo.svg" alt="Topshelf Merch" class="logo">
+    <div class="brand-txt"><b>Production Board</b><span id="fresh">Loading data...</span></div>
+  </div>
+  <div class="top-ctl">
+    <label class="ctl"><span>View as</span>
+      <select id="role">
+        <option value="lead">Leadership</option>
+        <option value="pm">Production manager</option>
+        <option value="dept">Department lead</option>
+        <option value="sales">Sales / CSR</option>
+        <option value="tv">Floor TV</option>
+      </select>
+    </label>
+    <label class="ctl" id="deptCtl" hidden><span>Department</span><select id="deptSel"></select></label>
+    <label class="ctl" id="repCtl"><span>Rep</span><select id="repSel"><option value="">All reps</option></select></label>
+    <button class="btn ghost" id="presentBtn" type="button" title="Presentation mode (P)">&#9655; Present</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+<div class="banner" id="banner" hidden></div>
+
+<main id="main">
+  <section class="view" id="v-overview"></section>
+  <section class="view" id="v-plan"></section>
+  <section class="view" id="v-runs"></section>
+  <section class="view" id="v-queue"></section>
+  <section class="view" id="v-ship"></section>
+  <section class="view" id="v-depts"></section>
+  <section class="view" id="v-reports"></section>
+  <section class="view" id="v-capacity"></section>
+</main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-in">
+    <button class="x" id="drawerX" type="button" aria-label="Close">&times;</button>
+    <div id="drawerBody"></div>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<!-- Chat -->
+<button class="chat-fab" id="chatFab" type="button" aria-label="Ask the board">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 6.5a1.5 1.5 0 1 0 0 .01zm5 0a1.5 1.5 0 1 0 0 .01zm5 0a1.5 1.5 0 1 0 0 .01z"/></svg>
+</button>
+<section class="chat" id="chat" aria-label="Board assistant" hidden>
+  <header><div><b>Ask the board</b><small id="chatMode">Answers from board data</small></div><button class="x" id="chatX" type="button" aria-label="Close chat">&times;</button></header>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chips" id="chatChips"></div>
+  <form id="chatForm"><input id="chatIn" autocomplete="off" placeholder="e.g. What's late in embroidery?"><button class="btn pri" type="submit">Ask</button></form>
+</section>
+
+<!-- Presentation -->
+<div class="present" id="present" hidden>
+  <div class="p-top"><img src="assets/tsm-logo.svg" alt="Topshelf Merch"><div class="p-meta" id="pMeta"></div>
+    <div class="p-ctl"><button type="button" id="pPrev" aria-label="Previous">&#8249;</button><button type="button" id="pPlay" aria-label="Pause">&#10074;&#10074;</button><button type="button" id="pNext" aria-label="Next">&#8250;</button><button type="button" id="pExit" aria-label="Exit">&times;</button></div></div>
+  <div class="p-stage" id="pStage"></div>
+  <div class="p-bar"><i id="pProg"></i></div>
+  <div class="p-dots" id="pDots"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
